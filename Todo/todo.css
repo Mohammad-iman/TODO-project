@@ -1,0 +1,84 @@
+body{
+    margin: 0px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin: 0px auto; */
+}
+
+h1{
+    color: rgb(0, 153, 255);
+}
+
+header{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+.search-input{
+    height: 30px;
+    width: 400px;
+    border: solid 2px rgb(0, 162, 255);
+    outline: none;
+    border-radius: 5px;
+}
+
+.to-do-list{
+    padding-left: 0px;
+    width: 400px;
+}
+
+h2{
+    text-align: center;
+}
+
+.to-do-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn{
+    background-color: rgb(0, 153, 255);
+    color: white;
+    padding: 3px 5px;
+    border-radius: 3px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.title{
+    font-weight: bold;
+    color: gray;
+    font-size: 18px;
+}
+
+.bottom-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.add-input{
+    height: 30px;
+    width: 350px;
+    border: solid 2px rgb(0, 162, 255);
+    outline: none;
+    /* border-radius: 5px; */
+}
+
+.add-btn{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: white;
+    color: rgb(0, 162, 255);
+    padding: 4px 3px;
+    border:solid 3px rgb(0, 162, 255);
+    cursor: pointer;
+    font-size: large
+}
